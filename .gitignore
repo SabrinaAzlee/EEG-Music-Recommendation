@@ -1,0 +1,16 @@
+# Participant data stays off GitHub
+raw/
+processed/
+features/
+features_final/
+merged_dataset/
+dataset_preparation/
+feature_selection_output/
+personalization_output/
+*.csv
+*.xlsx
+*.joblib
+*.pkl
+.ipynb_checkpoints/
+__pycache__/
+.env
